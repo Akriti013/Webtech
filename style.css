@@ -10,7 +10,7 @@
             }
             #nav_bar{
                 font: 150;
-                background-color: rgb(163, 216, 102);
+                /*background-color: rgb(163, 216, 102);*/
                 padding: 20px;
             }
             #nav_bar a{
@@ -25,16 +25,66 @@
                 height: 200px;
                 /*background-color: rgb(255, 255, 255);*/
             }
+             #left_panel{
+            height: 100%;
+            width: 40%;
+            background-color: rgb(100, 179, 216);
+            }
+            
+            #left_panel img {
+                height: 100%;
+                width: 40%;
+            }
+            #right_panel{
+                height:100%;
+                width: 40%;
+                background-color: aqua;
+            }
             .container{
                 height: 300px;
                 width: 100%;
-                background-color: rgb(115, 113, 223);
+                /*background-color: rgb(115, 113, 223);*/ 
                 display: flex;
                 gap: 50px;
                 padding: 20px;
                 align-items: center;
                 margin: 0 auto;
                 justify-content: center;
+            }
+            .profile_left_panel, .profile_right_panel {
+            width: 30%;
+            height: 6450px;
+            padding: 40px;
+            }
+
+            .profile_left_panel {
+                background-color: violet;
+            }
+
+            .profile_right_panel {
+                background-color: rgb(87, 201, 131) ;
+            }
+            .container input {
+            display: inline-block;
+            width: 100%;
+            
+            }
+
+            .container label {
+                display: inline-block;
+                width: 100%;
+                
+            }
+
+            .container_title {
+                display: flex;
+                background-color: #191b9c;
+                justify-content: center;
+                align-items: center;
+                height: 60px;
+                font-size: large;
+                font-weight: bold;
+
             }
             .product{
                 width: 200px;
