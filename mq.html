@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Media Query demo </title>
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <style>
+            #submit_btn{
+                background-color: bisque;
+                color:black;
+            }
+            @media (max-width:780px){
+                #submit_btn{
+                    background-color: brown;
+                    padding: 50px;
+                    color:white;
+                    display: block;
+                    width:100%;
+                }
+                #submit_btn:hover{
+                    background-color: rgb(112, 149, 252);
+                }
+                #title{
+                    font-size: 50px;
+                    font-weight: bold;
+                    color: rgb(16, 180, 221);
+                    display: block;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <input type="button" name="submit_btn" id="submit_btn" value="click here">
+        <div id="title"> Hello This is Aakriti!</div>
+    </body>
+</html>
