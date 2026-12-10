@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> JS basic</title>
+
+        <style>
+            .box{
+                    height: 50px;
+                    width: 50px;
+                    margin: 3px;
+                    display: inline-block;
+                    background-color: red;
+                    border-radius: 50%;
+                    text-align: center;
+            }
+            .box:hover{
+                    background-color: aq;
+                    cursor: pointer;
+            }
+         </style> 
+
+        <script>
+            document.write("Hello");
+            document.write("from");
+            document.write("JS");
+
+            document.write("<pre>");
+            document.writeln("Hello");
+            document.writeln("from");
+            document.writeln("JS");
+            document.write("</pre>");
+
+            let a= 10;
+            if(a >= 10){
+                let a = 20;
+                document.write("value of a inside if =" + a);
+            }
+            document.write("<br>");
+            document.write("value of a outside if =" + a);
+
+            document.write("<br>");
+
+            var number = 1;
+            for(let i=1; i<=4; i++){
+                document.write("<div class= 'box-group'> ");
+                    for(let j=1; j<=4; j++){
+                        document.write("<div class= 'box'>" +number+ "</div>");
+                        number++;
+                    }
+                document.write("</div>");
+            }
+
+            document.write("<br>");
+
+            for(let i=1; i<=5; i++){
+                document.write("<div class= 'box'> </div>");
+            }
+
+            /*  var a= 10;
+            if(a >= 10){
+                var a = 20;
+                document.write("value of a inside if =" + a);
+            }
+            document.write("<br>");
+            document.write("value of a outside if =" + a);
+
+            for(let i=1; i<=5; i++){
+                document.write(i + "<br>");
+            }
+            
+            var grade ='A';
+            switch (grade){
+                case 'A': 
+                    document.write("90% and above");
+                    break;
+                case 'B': 
+                    document.write("80% to 89%");
+                    break;
+                case 'C': 
+                    document.write("70% to 79%");
+                    break;
+                default:
+                    document.write("Invalid Grade");
+            } */
+        </script>
+    </head>
+    <body>
+
+
+    </body>
+</html>
