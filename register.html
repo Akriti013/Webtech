@@ -3,6 +3,7 @@
     <head>
         <title> Register Form</title>
         <link href="style.css" rel="stylesheet">
+         <script src="validate.js"> </script>
     </head>
     <body>
         <div id="nav_bar">
@@ -13,7 +14,7 @@
             <a href="register.html">Register</a>
         </div>
         <div id="reg_form">
-            <form  action="home.html" method="post"> <!-- action="process.php" for a dynamic page-->
+            <form  action="home.html" method="post" onsubmit="return validateRegForm()"> <!-- action="process.php" for a dynamic page-->
                 <div>
                     <label>First name: </label>
                     <input type="text" id="first_name" name="first_name"/>
